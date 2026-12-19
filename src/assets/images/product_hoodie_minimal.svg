@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F6EFE8"/>
+  <ellipse cx="300" cy="528" rx="150" ry="18" fill="#E6D9CC" opacity="0.55"/>
+  <!-- Wooden hanger hook -->
+  <path d="M300 72 C300 54 322 50 324 68 C326 82 308 88 300 100 L300 116" stroke="#4D3C2E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 112 L222 150 L378 150 Z" fill="#C7A686" stroke="#6E523A" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Hoodie body -->
+  <path d="M225 152 Q188 164 166 202 L116 378 Q112 394 128 400 L166 408 Q182 410 186 394 L212 278 L206 474 Q206 492 224 494 L376 494 Q394 492 394 474 L388 278 L414 394 Q418 410 434 408 L472 400 Q488 394 484 378 L434 202 Q412 164 375 152 L346 144 Q300 182 254 144 Z" fill="#B6A392" stroke="#3D2F24" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Hood drape -->
+  <path d="M240 144 Q246 98 300 96 Q354 98 360 144 Q342 192 300 198 Q258 192 240 144 Z" fill="#C6B5A4" stroke="#3D2F24" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M262 146 Q300 176 338 146" stroke="#6D5846" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Drawstrings -->
+  <path d="M284 188 Q281 242 284 268" stroke="#F6EFE8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M316 188 Q319 234 316 258" stroke="#F6EFE8" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="284" cy="272" r="4" fill="#6E523A"/>
+  <circle cx="316" cy="262" r="4" fill="#6E523A"/>
+  <!-- Kangaroo pocket -->
+  <path d="M236 372 L364 372 L380 436 Q382 446 370 448 L230 448 Q218 446 220 436 Z" fill="#A79280" stroke="#3D2F24" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Ribbed hem and cuffs -->
+  <rect x="208" y="468" width="184" height="26" rx="8" fill="#9D8775" stroke="#3D2F24" stroke-width="3.5"/>
+  <path d="M236 470 V492 M258 470 V492 M280 470 V492 M300 470 V492 M320 470 V492 M342 470 V492 M364 470 V492" stroke="#6D5846" stroke-width="2" opacity="0.6"/>
+  <rect x="122" y="376" width="54" height="28" rx="7" transform="rotate(14 149 390)" fill="#9D8775" stroke="#3D2F24" stroke-width="3.5"/>
+  <rect x="424" y="376" width="54" height="28" rx="7" transform="rotate(-14 451 390)" fill="#9D8775" stroke="#3D2F24" stroke-width="3.5"/>
+  <!-- Crescent subtle boutique mark -->
+  <text x="300" y="546" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#7D6857">MAHNIYA ATELIER</text>
+</svg>

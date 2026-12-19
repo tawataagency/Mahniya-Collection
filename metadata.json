@@ -1,0 +1,8 @@
+{
+  "name": "ماه نیا کالکشن",
+  "description": "پیش‌نمایش فروشگاه اینترنتی ماه نیا کالکشن—فروش آنلاین انواع پوشاک زنانه و دخترانه،",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

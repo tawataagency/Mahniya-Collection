@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F6EFE8"/>
+  <ellipse cx="300" cy="522" rx="185" ry="20" fill="#E6D9CC" opacity="0.55"/>
+  <!-- Soft folded knit scarf -->
+  <path d="M134 268 Q134 236 168 236 L380 236 Q414 236 414 268 L414 398 Q414 430 380 430 L282 430 L282 496 Q282 508 268 508 L188 508 Q174 508 174 496 L174 430 L168 430 Q134 430 134 398 Z" fill="#D8C8B8" stroke="#3D2F24" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Scarf woven stripes -->
+  <path d="M142 290 H406 M142 332 H406 M142 374 H406 M142 406 H406" stroke="#B6A08C" stroke-width="3" opacity="0.65"/>
+  <path d="M180 242 V424 M218 242 V424 M256 242 V424 M294 242 V424 M332 242 V424 M370 242 V424" stroke="#A68D77" stroke-width="2.2" opacity="0.5"/>
+  <!-- Fringe tassels -->
+  <g stroke="#6E523A" stroke-width="4" stroke-linecap="round">
+    <path d="M186 508 V530"/><path d="M204 508 V532"/><path d="M222 508 V528"/><path d="M240 508 V532"/><path d="M258 508 V530"/><path d="M272 508 V528"/>
+  </g>
+  <!-- Matching knit beanie overlapping on right -->
+  <path d="M318 296 C318 190 368 142 418 142 C468 142 518 190 518 296 Z" fill="#8B6248" stroke="#3D2F24" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Pom-pom -->
+  <circle cx="418" cy="126" r="24" fill="#9E765B" stroke="#3D2F24" stroke-width="4"/>
+  <!-- Beanie ribbed brim -->
+  <rect x="308" y="280" width="220" height="62" rx="18" fill="#7D563E" stroke="#3D2F24" stroke-width="4.5"/>
+  <g stroke="#5E3E2A" stroke-width="2.5" opacity="0.65">
+    <path d="M336 286 V336"/><path d="M362 286 V336"/><path d="M388 286 V336"/><path d="M418 286 V336"/><path d="M448 286 V336"/><path d="M474 286 V336"/><path d="M500 286 V336"/>
+  </g>
+  <g stroke="#6C4934" stroke-width="2" opacity="0.55">
+    <path d="M418 146 Q378 210 364 278"/>
+    <path d="M418 146 Q418 210 418 278"/>
+    <path d="M418 146 Q458 210 472 278"/>
+  </g>
+  <text x="300" y="562" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#7D6857">MAHNIYA ATELIER</text>
+</svg>

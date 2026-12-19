@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F6EFE8"/>
+  <ellipse cx="300" cy="518" rx="145" ry="18" fill="#E6D9CC" opacity="0.55"/>
+  <!-- Wooden hanger -->
+  <path d="M300 72 C300 54 322 50 324 68 C326 82 308 88 300 100 L300 116" stroke="#4D3C2E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 112 L222 152 L378 152 Z" fill="#C7A686" stroke="#6E523A" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Cropped trench body -->
+  <path d="M222 154 L164 188 L112 372 Q108 386 124 392 L162 400 Q176 402 180 388 L210 278 L206 438 Q206 452 222 452 L378 452 Q394 452 394 438 L390 278 L420 388 Q424 402 438 400 L476 392 Q492 386 488 372 L436 188 L378 154 L336 146 L300 198 L264 146 Z" fill="#E3D5C5" stroke="#3D2F24" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Wide lapels -->
+  <path d="M264 146 L232 228 L300 286 L300 198 Z" fill="#EFE4D7" stroke="#3D2F24" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M336 146 L368 228 L300 286 L300 198 Z" fill="#EFE4D7" stroke="#3D2F24" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Double-breasted tortoiseshell buttons -->
+  <circle cx="268" cy="296" r="8" fill="#5A3F2B"/>
+  <circle cx="332" cy="296" r="8" fill="#5A3F2B"/>
+  <circle cx="268" cy="356" r="8" fill="#5A3F2B"/>
+  <circle cx="332" cy="356" r="8" fill="#5A3F2B"/>
+  <!-- Waist tie belt -->
+  <rect x="204" y="388" width="192" height="22" rx="6" fill="#D2C0AD" stroke="#3D2F24" stroke-width="3.5"/>
+  <path d="M294 388 L272 478 L294 484 L306 410 Z" fill="#C9B6A1" stroke="#3D2F24" stroke-width="3.5" stroke-linejoin="round"/>
+  <rect x="288" y="384" width="24" height="30" rx="5" fill="none" stroke="#5A3F2B" stroke-width="4"/>
+  <!-- Cuff straps -->
+  <rect x="118" y="352" width="54" height="16" rx="5" transform="rotate(14 145 360)" fill="#D2C0AD" stroke="#3D2F24" stroke-width="3"/>
+  <rect x="428" y="352" width="54" height="16" rx="5" transform="rotate(-14 455 360)" fill="#D2C0AD" stroke="#3D2F24" stroke-width="3"/>
+  <text x="300" y="542" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#7D6857">MAHNIYA ATELIER</text>
+</svg>
